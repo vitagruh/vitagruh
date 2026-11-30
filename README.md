@@ -1,6 +1,6 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:8C3A3A,100:2B2B2B&height=120&section=header&text=vitagruh&fontSize=40&fontColor=ffffff&animation=fadeIn" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:8C3A3A%2C100:2B2B2B&height=120&section=header&text=vitagruh&fontSize=40&fontColor=ffffff&animation=fadeIn" />
     <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8C3A3A,100:2B2B2B&height=120&section=header&text=vitagruh&fontSize=40&fontColor=2B2B2B&animation=fadeIn" width="100%" alt="vitagruh — profile banner" />
   </picture>
 </p>
