@@ -43,11 +43,6 @@ Also in the portfolio: [yandexmusic2ytmusic](https://github.com/vitagruh/yandexm
 ## Metrics
 
 <p align="center">
-  <img height="195" src="https://github-readme-stats.vercel.app/api?username=vitagruh&show_icons=true&theme=transparent&hide_border=true&hide_rank=true&hide=contribs" alt="GitHub statistics for vitagruh: commits, pull requests and issues" />
-  <img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vitagruh&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Most used languages across vitagruh repositories" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=vitagruh&theme=transparent&hide_border=true&background=00000000" alt="Contribution streak for vitagruh" />
 </p>
 
